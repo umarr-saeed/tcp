@@ -1,0 +1,224 @@
+/*explain topbar*/
+.topbar{
+	background-color:#FFBF00;
+	height: 40px;
+}
+.image-height{
+	height: 500px;
+	object-fit: cover;
+}
+/*top pics sliders*/
+.title1 {
+font-family: 'Pacifico', cursive;
+
+}
+.carousel-caption {
+    left: 7%;
+ }
+.navbar-nav {
+   border-right: 5px solid #ccc;
+  
+}
+
+/*explain the featured-videos*/
+.featured-text{
+	font-family: 'Courier New', monospace;
+}
+/*explain the tcp 3rd section paras*/
+.heading1{
+	 font-family: 'Sisterhood' !important;
+}
+.paragraph1{
+ color:#808080;
+ font-family: serif; font-size:20px;"
+}
+/*summary part*/
+summary{
+	color: #808080;
+	cursor: pointer;
+	font-family: 'Courier New', monospace
+}
+.para1{
+	color:#808080;
+	 font-family: serif;
+
+}
+/*video card section*/
+.text-size{
+	font-family: 'Courier New', monospace;
+	 cursor:pointer;
+}
+/*articles card section*/
+.text-muted2{
+ color:#67698E;
+}
+.text-article1{
+font-family: 'Courier New', monospace; 
+cursor:pointer;
+}
+
+/*featured-text section*/
+.featured-text{
+	font-family: 'Courier New', monospace ;
+}
+
+/*books-text section*/
+.books-text{
+ font-family: 'Courier New', monospace ;
+}
+.expertise-section1{
+ background-color: #143D59;
+}
+.book-link{
+	font-family: 'Courier New', monospace ;
+}
+ .nav-link{
+position: relative;
+}
+
+.nav-link::after{
+content: "";
+position: absolute;
+width: 0;
+height: 2px;
+background: #dc3545; /* danger color */
+left: 0;
+bottom: 0;
+transition: 0.9s;
+}
+
+.nav-link:hover::after{
+width: 100%;
+}
+
+
+
+/*explain tcp-studio.page*/
+
+</*explain the image-section*/
+.studio-image-height{
+	height: 500px;
+	object-fit: cover;
+}
+</*explain the video-section*/
+.studio-text-description{
+ color:#67698E;
+}
+.studio-text-description{
+font-family: 'Courier New', monospace; 
+cursor:pointer;
+}
+.studio-Read-More{
+	font-family: 'Courier New', monospace; 
+	cursor: pointer;
+}
+</*explain the button-section*/
+.studio-section-text{
+	background-color: #143D59;
+}
+
+/*explain tcp-tools.page*/
+
+/*explian hero section border*/
+.tools-border-width {
+	width: 10%;
+}
+/*explian books-part */
+.tools-books-title {
+font-family: 'Courier New', monospace ;
+}
+
+/*explain tcp-articles.page*/
+/*explain the articles-part-caption*/
+
+.image-logo{
+	width:80px; 
+	height:80px; 
+	object-fit:cover
+}
+.tag-link-card{
+	color: black;
+  text-decoration: none
+  transition: color 0.3s; 
+}
+
+.tag-link-card:hover {
+  color: red; 
+  cursor: pointer
+}
+
+/*explain the tag-section*/
+.tag-link {
+	color: #6c757d;
+  text-decoration: none; 
+  transition: color 0.3s; 
+}
+
+.tag-link:hover {
+  color: red; /* hover color */
+  cursor: pointer;
+}
+
+.page-link {
+	 color: red; 
+  cursor: pointer
+}
+.page-link:hover{
+	color: #6c757d;
+  text-decoration: none; 
+  transition: color 0.3s; 
+}
+
+/*explain tcp-About.page*/
+/*explain the about-founder*/
+
+.founder-text{
+font-family: 'Courier New', monospace;
+}
+.text-about-founder{
+ color:#808080;
+ font-family: serif; 
+ font-size:18px;"
+}
+/*explain the joureny-founder*/
+.journey-text{
+ font-family: 'Courier New', monospace;
+}
+/*explain tcp-programs.page*/
+/*explain the parallax*/
+
+.parallax{
+	background-image: url("img/Program-tcp1.png");
+	height: 500px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+.text-style{
+	font-family: 'Courier New', monospace ;
+}
+.parallax-section{
+	background-image: url("img/Program-tcp2.png");
+	height: 600px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+/*explain the blog-sction*/
+.article-blog-caption{
+font-family: 'Open Sans';
+}
+
+.image-bullet{
+	width:35px; 
+	height:35px; 
+	object-fit:cover
+}
+
+.background-color{
+	background-color: #143D59;
+}
